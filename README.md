@@ -24,7 +24,7 @@ An Enterprise Service Desk & IT Service Management Web Application built with Re
 
 ### Step 1: Open Terminal in Project Directory
 ```bash
-cd C:\Users\WIN11\.gemini\antigravity\scratch\itsm_portal
+cd C:\Users\WIN11\itsm_portal
 ```
 
 ### Step 2: Install Dependencies (if not already installed)
